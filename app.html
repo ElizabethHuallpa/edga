@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>EDGA-MC · Plataforma</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:#F4F7F9;color:#1B2B3A}
+.sb{width:264px;background:#0B2545;display:flex;flex-direction:column;position:fixed;top:0;bottom:0;left:0;z-index:20;transition:transform .2s}
+.sbr{padding:18px;border-bottom:1px solid rgba(255,255,255,.12);display:flex;gap:12px;align-items:center}
+.lg{background:#C8102E;color:#fff;font-weight:700;border-radius:10px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;font-size:12px;flex:none}
+.nm{color:#fff;font-weight:600;font-size:15px;line-height:1.2}.tg{font-size:12px;color:#A9BBD0;margin-top:2px}
+.nv{flex:1;overflow:auto;padding:10px 12px}.lb{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#8FA6BF;margin:16px 10px 6px}
+.nv a{display:block;padding:10px 12px;border-radius:8px;color:#D5E0EC;text-decoration:none;font-size:14px;font-weight:500;margin-bottom:2px}
+.nv a:hover{background:rgba(255,255,255,.08);color:#fff}.nv a.on{background:rgba(200,16,46,.25);color:#fff;box-shadow:inset 3px 0 0 #C8102E}
+.ft{padding:12px;border-top:1px solid rgba(255,255,255,.12)}.ft a{display:block;text-align:center;padding:10px;border-radius:8px;color:#D5E0EC;text-decoration:none;font-size:14px;border:1px solid rgba(255,255,255,.25)}
+.mn{margin-left:264px}.tp{background:#fff;border-bottom:1px solid #E1E8EE;padding:10px 28px;display:flex;justify-content:space-between;align-items:center;gap:12px;height:66px}
+.tt{font-size:20px;font-weight:600;color:#0B4A8F}.bc{font-size:13px;color:#3B4C5C}.us{display:flex;align-items:center;gap:12px;text-align:right}.un{font-size:14px;font-weight:600}.ur{font-size:12px;color:#3B4C5C}
+.av{width:40px;height:40px;border-radius:50%;background:#0B4A8F;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:600;flex:none}
+iframe{border:0;width:100%;height:calc(100vh - 66px);display:block}.hb{display:none;background:none;border:0;font-size:22px;cursor:pointer;color:#0B4A8F}
+@media(max-width:900px){.sb{transform:translateX(-100%)}.sb.open{transform:none}.mn{margin-left:0}.hb{display:block}}
+</style></head><body>
+<aside class="sb" id="sb"><div class="sbr"><div class="lg">PERÚ</div><div><div class="nm">Acervo documental</div><div class="tg" id="tag"></div></div></div><nav class="nv" id="nv" aria-label="Menú principal"></nav><div class="ft"><a href="ingreso.html">Cerrar sesión</a></div></aside>
+<div class="mn"><header class="tp"><div style="display:flex;align-items:center;gap:10px"><button class="hb" id="hb" aria-label="Abrir menú">☰</button><div><div class="tt" id="tt"></div><div class="bc" id="bc"></div></div></div><div class="us"><div><div class="un">[Nombre del usuario]</div><div class="ur" id="ur"></div></div><div class="av" id="av">NU</div></div></header>
+<iframe id="fr" title="Contenido"></iframe></div>
+<script>
+var ROLES={"admin": {"label": "Administrador", "arch": "Archivo Central", "panel": "panel-admin", "menu": [["Resumen", [["Panel general", "panel-admin"]]], ["Acervo", [["Inventario", "inventario"], ["Catálogo público ↗", "catalogo.html"]]], ["Procesos", [["Transferencias", "transferencias"], ["Servicios", "servicios"], ["Asistencias técnicas", "asistencias"], ["Eliminación", "eliminacion"]]], ["Reportes", [["Tablero", "tablero"]]], ["Administración", [["Usuarios y perfiles", "usuarios"], ["Normativa", "normativa"]]]]}, "supervisor": {"label": "Supervisor", "arch": "Archivo Central", "panel": "panel-supervisor", "menu": [["Resumen", [["Panel", "panel-supervisor"]]], ["Acervo", [["Inventario", "inventario"], ["Catálogo público ↗", "catalogo.html"]]], ["Procesos", [["Verificación de transferencias", "transferencias"], ["Servicios", "servicios"], ["Asistencias técnicas", "asistencias"], ["Eliminación", "eliminacion"]]], ["Reportes", [["Tablero", "tablero"]]], ["Consulta", [["Normativa", "normativa"]]]]}, "gestion": {"label": "Responsable de archivo de gestión", "arch": "Archivo de gestión · DPHI", "panel": "panel-gestion", "menu": [["Resumen", [["Mi panel", "panel-gestion"]]], ["Mi archivo", [["Mi acervo", "inventario"], ["Mis transferencias", "transferencias"], ["Mis servicios", "servicios"], ["Asistencias técnicas", "asistencias"]]], ["Reportes", [["Mi tablero", "tablero"]]], ["Consulta", [["Normativa", "normativa"]]]]}, "desconcentrado": {"label": "Responsable de archivo desconcentrado", "arch": "Archivo desconcentrado · Áncash", "panel": "panel-desconcentrado", "menu": [["Resumen", [["Mi panel", "panel-desconcentrado"]]], ["Mi archivo", [["Mi acervo", "inventario"], ["Transferencias recibidas", "transferencias"], ["Servicios", "servicios"], ["Asistencias técnicas", "asistencias"], ["Eliminación", "eliminacion"]]], ["Reportes", [["Mi tablero", "tablero"]]], ["Consulta", [["Normativa", "normativa"]]]]}, "operador": {"label": "Operador", "arch": "Archivo Central", "panel": "panel-operador", "menu": [["Resumen", [["Mis tareas", "panel-operador"]]], ["Trabajo", [["Registro de inventario", "inventario"]]], ["Consulta", [["Normativa", "normativa"]]]]}};
+var q=new URLSearchParams(location.search),rol=ROLES[q.get('rol')]?q.get('rol'):'gestion',R=ROLES[rol];
+document.getElementById('tag').textContent=R.arch;document.getElementById('ur').textContent=R.label+' · '+R.arch;
+var nv=document.getElementById('nv'),links=[];
+R.menu.forEach(function(s){var l=document.createElement('span');l.className='lb';l.textContent=s[0];nv.appendChild(l);
+ s[1].forEach(function(it){var a=document.createElement('a');a.textContent=it[0];
+  if(it[1].indexOf('.html')>0){a.href=it[1];a.target='_blank';a.rel='noopener'}else{a.href='#';a.onclick=function(e){e.preventDefault();go(it[1],it[0]);document.getElementById('sb').classList.remove('open')};a.dataset.p=it[1];links.push(a)}
+  nv.appendChild(a)})});
+function go(p,t){document.getElementById('fr').src='content/'+p+'.html';document.getElementById('tt').textContent=t;document.getElementById('bc').textContent='Inicio / '+t;
+ links.forEach(function(a){a.classList.toggle('on',a.dataset.p===p)})}
+go(R.panel,R.menu[0][1][0][0]);
+document.getElementById('hb').onclick=function(){document.getElementById('sb').classList.toggle('open')};
+</script></body></html>

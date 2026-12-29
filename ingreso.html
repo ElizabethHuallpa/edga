@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>EDGA-MC · Ingreso</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>*{box-sizing:border-box}body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;font-family:Inter,system-ui,sans-serif;background:linear-gradient(135deg,#0B2545,#0B4A8F)}
+.cd{background:#fff;border-radius:18px;padding:36px;width:100%;max-width:460px;box-shadow:0 20px 40px rgba(0,0,0,.3)}
+.lgo{display:flex;justify-content:center;font-size:12px;font-weight:600;color:#fff;margin-bottom:14px}.lgo span:first-child{background:#C8102E;padding:9px 11px}.lgo span:last-child{background:#3A3F44;padding:9px 11px}
+h1{margin:0;text-align:center;font-size:22px;color:#0B2545}.sb{text-align:center;color:#3B4C5C;font-size:14px;margin:6px 0 20px}
+label{display:block;font-size:13px;font-weight:600;color:#3B4C5C;margin:12px 0 4px}input,select{width:100%;border:1px solid #8497A8;border-radius:8px;padding:11px;font:inherit;font-size:14px;color:#1B2B3A}
+.bt{width:100%;margin-top:18px;background:#C8102E;color:#fff;border:0;border-radius:8px;padding:12px;font:inherit;font-weight:600;cursor:pointer}
+.dm{margin-top:22px;border-top:1px solid #DDE5EC;padding-top:14px}.dm b{display:block;font-size:13px;color:#3B4C5C;margin-bottom:8px}.dm a{display:block;padding:9px 12px;margin-bottom:6px;border:1px solid #C9D5DF;border-radius:8px;color:#0B4A8F;text-decoration:none;font-size:14px;font-weight:500}.dm a:hover{background:#E3ECF7}
+.ft{text-align:center;font-size:13px;margin-top:14px}.ft a{color:#0B5CAD}</style></head><body><div class="cd">
+<div class="lgo"><span>PERÚ</span><span>Ministerio de Cultura</span></div><h1>Ingreso al Acervo Documental</h1><p class="sb">Acceso para archivos de gestión, desconcentrados y Archivo Central</p>
+<form onsubmit="event.preventDefault();location.href='app.html?rol='+document.getElementById('r').value">
+<label for="u">Usuario institucional</label><input id="u" placeholder="usuario@cultura.gob.pe" autocomplete="username">
+<label for="p">Contraseña</label><input id="p" type="password" placeholder="••••••••" autocomplete="current-password">
+<label for="r">Perfil (solo para la demostración)</label><select id="r"><option value="admin">Administrador</option><option value="supervisor">Supervisor</option><option value="gestion" selected>Responsable de archivo de gestión</option><option value="desconcentrado">Responsable de archivo desconcentrado</option><option value="operador">Operador</option></select>
+<button class="bt" type="submit">Ingresar</button></form>
+<div class="dm"><b>Ingreso rápido de demostración</b><a href="app.html?rol=admin">Administrador</a><a href="app.html?rol=supervisor">Supervisor</a><a href="app.html?rol=gestion">Responsable de archivo de gestión · DPHI</a><a href="app.html?rol=desconcentrado">Responsable de archivo desconcentrado · Áncash</a><a href="app.html?rol=operador">Operador</a></div>
+<div class="ft"><a href="index.html">← Volver al portal público</a></div></div></body></html>

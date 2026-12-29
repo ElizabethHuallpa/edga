@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>EDGA-MC · Portal EDGA-MC</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<style>
+body{margin:0}
+a{color:#0B5CAD}a:hover{color:#08427F}
+.nav a{padding:16px 18px;color:#1B2B3A;text-decoration:none;font-weight:500;font-size:15px;border-bottom:3px solid transparent}
+.nav a:hover{border-bottom-color:#C8102E;color:#0B4A8F}
+.tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;width:132px;height:112px;background:#1766B3;color:#fff;border-radius:14px;text-decoration:none;font-size:14px;font-weight:500;text-align:center;box-shadow:0 4px 12px rgba(11,74,143,.25)}
+.tile:hover{background:#0E4F8F;color:#fff}
+.card{background:#fff;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;flex:1;min-width:230px}
+.faq details{border-bottom:1px solid #C9D5DF;padding:16px 4px}
+.faq summary{cursor:pointer;font-size:17px;font-weight:500;color:#0B4A8F}
+.faq p{margin:10px 0 0;color:#3B4C5C;line-height:1.55}
+</style>
+</head>
+<body>
+<div style="font-family:Inter,system-ui,sans-serif;color:#1B2B3A;background:#fff;min-width:320px">
+
+<header style="background:#fff;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:6px 40px;border-bottom:1px solid #E1E8EE;font-family:Inter,system-ui,sans-serif"><div style="display:flex;align-items:center;gap:14px"><div style="display:flex;font-size:12px;font-weight:600;color:#fff"><span style="background:#C8102E;padding:8px 10px">PERÚ</span><span style="background:#3A3F44;padding:8px 10px">Ministerio de Cultura</span></div><div style="font-size:15px;font-weight:600;color:#0B4A8F;line-height:1.2">Acervo Documental<br>Institucional</div></div><nav class="nav" style="display:flex;align-items:center;gap:4px;flex-wrap:wrap"><a href="index.html" style="border-bottom-color:#C8102E;color:#0B4A8F">Inicio</a><a href="historia.html">Historia</a><a href="catalogo.html">Catálogo</a><a href="ingreso.html" style="margin-left:14px;border:2px solid #C8102E;border-radius:999px;color:#C8102E;padding:8px 18px">Ingresar</a></nav></header>
+
+<section style="background:#0B4A8F;background-image:radial-gradient(rgba(255,255,255,.12) 2px,transparent 2px);background-size:26px 26px;padding:64px 40px 96px;text-align:center;color:#fff">
+<h1 style="margin:0 0 8px;font-size:40px;font-weight:600">Memoria documental del Ministerio de Cultura</h1>
+<p style="margin:0 auto 28px;font-size:18px;max-width:720px;opacity:.95">Consulta fondos, series y documentos de los archivos de gestión, el Archivo Central y las Direcciones Desconcentradas de Cultura.</p>
+<div style="display:flex;align-items:center;max-width:860px;margin:0 auto;background:#fff;border-radius:999px;padding:6px 8px 6px 28px">
+<input type="search" aria-label="Buscar en el acervo" placeholder="Busca por fondo, serie, expediente o productor" style="flex:1;border:0;outline:0;font-size:18px;font-family:inherit;padding:12px 0;color:#1B2B3A;background:transparent">
+<button type="button" aria-label="Buscar" style="width:48px;height:48px;border:0;border-radius:50%;background:#C8102E;cursor:pointer;display:flex;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M16 16l5 5"/></svg></button>
+</div>
+<p style="margin:14px 0 0;font-size:15px"><a href="#" style="color:#fff">Búsqueda avanzada</a> · por fondo, serie, fechas extremas, archivo custodio y nivel de descripción</p>
+</section>
+
+<section style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;padding:0 40px;margin-top:-56px;position:relative">
+<a class="tile" href="catalogo.html"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="4" rx="1"/><rect x="3" y="10" width="18" height="4" rx="1"/><rect x="3" y="16" width="18" height="4" rx="1"/></svg>Fondos institucionales</a>
+<a class="tile" href="catalogo.html"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg>Series documentales</a>
+<a class="tile" href="catalogo.html"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M4 18l6-5 4 3 3-2 4 3"/></svg>Fotografías</a>
+<a class="tile" href="catalogo.html"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/></svg>Planos y mapas</a>
+<a class="tile" href="catalogo.html"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/></svg>Audiovisuales</a>
+<a class="tile" href="catalogo.html"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>Documentos digitalizados</a>
+<a class="tile" href="catalogo.html"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 10-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Archivos de las DDC</a>
+<a class="tile" href="catalogo.html"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2zM12 6v14"/></svg>Instrumentos de descripción</a>
+</section>
+
+<section style="background:#ECF1F5;margin-top:56px;padding:56px 40px">
+<h2 style="margin:0 0 32px;text-align:center;font-size:32px;font-weight:400;color:#0B4A8F">Selección de temas destacados</h2>
+<div style="display:flex;flex-wrap:wrap;gap:20px">
+<div class="card"><div style="height:150px;background:linear-gradient(135deg,#4A6785,#8BA3BA);display:flex;align-items:flex-end;padding:10px 14px;font-size:12px;color:#fff">Imagen de documento destacado</div><div style="padding:18px 20px;display:flex;flex-direction:column;gap:8px;flex:1"><div style="font-size:21px;color:#0B4A8F">Patrimonio Cultural de la Nación</div><div style="font-size:14px;color:#3B4C5C;line-height:1.5">Documentación vinculada a bienes declarados patrimonio cultural.</div><a href="#" style="margin-top:auto;align-self:flex-end;font-size:14px;font-weight:600">VER +</a></div></div>
+<div class="card"><div style="height:150px;background:linear-gradient(135deg,#6B5A4A,#B79F86);display:flex;align-items:flex-end;padding:10px 14px;font-size:12px;color:#fff">Imagen de documento destacado</div><div style="padding:18px 20px;display:flex;flex-direction:column;gap:8px;flex:1"><div style="font-size:21px;color:#0B4A8F">Memoria institucional</div><div style="font-size:14px;color:#3B4C5C;line-height:1.5">Resoluciones, informes y expedientes que cuentan la historia del Ministerio.</div><a href="#" style="margin-top:auto;align-self:flex-end;font-size:14px;font-weight:600">VER +</a></div></div>
+<div class="card"><div style="height:150px;background:linear-gradient(135deg,#3F6B5E,#8DB5A7);display:flex;align-items:flex-end;padding:10px 14px;font-size:12px;color:#fff">Imagen de documento destacado</div><div style="padding:18px 20px;display:flex;flex-direction:column;gap:8px;flex:1"><div style="font-size:21px;color:#0B4A8F">Archivos de las regiones</div><div style="font-size:14px;color:#3B4C5C;line-height:1.5">Fondos custodiados por las Direcciones Desconcentradas de Cultura.</div><a href="#" style="margin-top:auto;align-self:flex-end;font-size:14px;font-weight:600">VER +</a></div></div>
+<div class="card"><div style="height:150px;background:linear-gradient(135deg,#5A4A6B,#A596B8);display:flex;align-items:flex-end;padding:10px 14px;font-size:12px;color:#fff">Imagen de documento destacado</div><div style="padding:18px 20px;display:flex;flex-direction:column;gap:8px;flex:1"><div style="font-size:21px;color:#0B4A8F">Fotografías y planos</div><div style="font-size:14px;color:#3B4C5C;line-height:1.5">Material gráfico digitalizado y autorizado para su consulta.</div><a href="#" style="margin-top:auto;align-self:flex-end;font-size:14px;font-weight:600">VER +</a></div></div>
+</div>
+</section>
+
+<section style="max-width:900px;margin:0 auto;padding:56px 40px" class="faq">
+<h2 style="margin:0 0 20px;font-size:32px;font-weight:400;color:#0B4A8F">Consultas frecuentes</h2>
+<details open><summary>¿Cómo consulto un documento del acervo?</summary><p>Usa el buscador o navega por fondos y series. Cada registro indica su condición de acceso y si existe copia digital disponible.</p></details>
+<details><summary>¿Cómo solicito una copia o una consulta presencial?</summary><p>Desde la pestaña Servicios puedes registrar tu solicitud indicando el documento y el archivo que lo custodia.</p></details>
+<details><summary>¿Por qué algunos documentos no están disponibles?</summary><p>Se publican solo los documentos autorizados. Los que contienen datos personales, información reservada o derechos de terceros tienen acceso restringido.</p></details>
+<details><summary>¿Cómo se organiza el acervo?</summary><p>Por fondos, secciones, series, expedientes y documentos, respetando su procedencia. El registro indica el archivo custodio y la ubicación del original físico.</p></details>
+<details><summary>¿Qué es una transferencia documental?</summary><p>Es el traslado formal de documentación desde un archivo de gestión al Archivo Central o a un archivo desconcentrado. Consulta el procedimiento en la pestaña Transferencias.</p></details>
+</section>
+
+<footer style="background:#0B4A8F;color:#fff;padding:36px 40px;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;font-size:14px;line-height:1.6">
+<div><strong style="font-size:16px">Ministerio de Cultura</strong><br>Oficina de Atención al Ciudadano y Gestión Documentaria<br>Archivo Central</div>
+<div style="display:flex;gap:20px"><a href="#" style="color:#fff">Condiciones de acceso y uso</a><a href="#" style="color:#fff">Protección de datos personales</a><a href="#" style="color:#fff">Contacto</a></div>
+</footer>
+</div>
+</body></html>
